@@ -1,1 +1,2 @@
-Welcome to the GameDesignDocument wiki!
+- https://github.com/ryutamaki/MakeSchool/wiki/Super-Hexagon-liked-game
+- https://github.com/ryutamaki/MakeSchool/wiki/Zelda-liked-game
