@@ -47,6 +47,7 @@ Like a infinite run game, you continue and game gets faster, more difficult.
 
 ## MVP
 
+Week 1: 2015-07-13 ~ 2015-07-18
 - Create GameScene
 - Add orbit which players can move
 - Create Player
@@ -57,7 +58,12 @@ Like a infinite run game, you continue and game gets faster, more difficult.
 - Move obstacle orbits towards to the blackhole.(which means obstacle orbits get smaller)
 - Add obstacles onto obstacle orbits
 - Check collisions
-- Check is Game Over
+
+Week 2: 2015-07-21 ~ 2015-07-25
+**Polish game: I wanna make this game fun use this week**
+
+Week 3: 2015-07-28 ~ 2015-08-01
+- Check if Game Over
 - Create Menu Scene
 - Create multiplayer mode which just compare scores
 	- If I could, I wanna create same obstacle pattern between a friend and me
