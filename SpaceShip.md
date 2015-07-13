@@ -49,16 +49,16 @@ Like a infinite run game, you continue and game gets faster, more difficult.
 ## MVP
 
 Week 1: 2015-07-13 ~ 2015-07-18
-- Create GameScene
-- Add orbit which players can move
-- Create Player
-- Ride player onto an orbit
-- Add touch handling to move player along the orbit
-- Create Obstacle
-- Create orbits which obstacles are places
-- Move obstacle orbits towards to the blackhole.(which means obstacle orbits get smaller)
-- Add obstacles onto obstacle orbits
-- Check collisions
+[x] Create GameScene
+[ ] Add orbit which players can move
+[x] Create Player
+[ ] Ride player onto an orbit
+[ ] Add touch handling to move player along the orbit
+[ ] Create Obstacle
+[ ] Create orbits which obstacles are places
+[ ] Move obstacle orbits towards to the blackhole.(which means obstacle orbits get smaller)
+[ ] Add obstacles onto obstacle orbits
+[ ] Check collisions
 
 Week 2: 2015-07-21 ~ 2015-07-25
 **Polish game: I wanna make this game fun use this week**
