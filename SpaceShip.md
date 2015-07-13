@@ -10,6 +10,7 @@ Compete with friends
 
 ## Gameplay Mechanics
 
+I am inspired by "Super Hexagon".
 There is a black hole at the center of screen.
 Players rotate on orbit around the black hole.
 Debris is coming from outer space and try players into black hole.
