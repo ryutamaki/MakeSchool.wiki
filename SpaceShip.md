@@ -60,7 +60,7 @@ Week 1: 2015-07-13 ~ 2015-07-18
 - [x] Move obstacle orbits towards to the blackhole.(which means obstacle orbits get smaller)
 - [x] Add obstacles onto obstacle orbits
 - [x] Spawn other obstacle orbit
-- [ ] Check collisionsx
+- [ ] Check collisions
 
 Week 2: 2015-07-21 ~ 2015-07-25
 **Polish game: I wanna make this game fun use this week**
