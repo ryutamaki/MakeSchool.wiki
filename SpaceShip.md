@@ -50,17 +50,17 @@ Like a infinite run game, you continue and game gets faster, more difficult.
 
 Week 1: 2015-07-13 ~ 2015-07-18
 
-- [x] Create GameScene
-- [x] Add orbit which players can move
-- [x] Create Player
-- [x] Ride player onto an orbit
-- [x] Add touch handling to move player along the orbit
-- [x] Create Obstacle
-- [x] Create orbits which obstacles are places
-- [x] Move obstacle orbits towards to the blackhole.(which means obstacle orbits get smaller)
-- [x] Add obstacles onto obstacle orbits
-- [x] Spawn other obstacle orbit
-- [ ] Check collisions
+- [x] (7/13) Create GameScene
+- [x] (7/13) Add orbit which players can move
+- [x] (7/13) Create Player
+- [x] (7/13) Ride player onto an orbit
+- [x] (7/14) Add touch handling to move player along the orbit
+- [x] (7/13) Create Obstacle
+- [x] (7/13) Create orbits which obstacles are places
+- [x] (7/14) Move obstacle orbits towards to the blackhole.(which means obstacle orbits get smaller)
+- [x] (7/14) Add obstacles onto obstacle orbits
+- [x] (7/14) Spawn other obstacle orbit
+- [x] (7/14) Check collisions
 - [ ] Create MenuScene
 - [ ] Go to GameScene from MenuScene
 - [ ] Get back to MenuScene from GameScene when game is over
