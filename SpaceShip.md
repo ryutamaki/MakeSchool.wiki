@@ -54,12 +54,13 @@ Week 1: 2015-07-13 ~ 2015-07-18
 - [x] Add orbit which players can move
 - [x] Create Player
 - [x] Ride player onto an orbit
-- [ ] Add touch handling to move player along the orbit
-- [ ] Create Obstacle
-- [ ] Create orbits which obstacles are places
-- [ ] Move obstacle orbits towards to the blackhole.(which means obstacle orbits get smaller)
-- [ ] Add obstacles onto obstacle orbits
-- [ ] Check collisions
+- [x] Add touch handling to move player along the orbit
+- [x] Create Obstacle
+- [x] Create orbits which obstacles are places
+- [x] Move obstacle orbits towards to the blackhole.(which means obstacle orbits get smaller)
+- [x] Add obstacles onto obstacle orbits
+- [ ] Spawn other obstacle orbit
+- [ ] Check collisionsx
 
 Week 2: 2015-07-21 ~ 2015-07-25
 **Polish game: I wanna make this game fun use this week**
