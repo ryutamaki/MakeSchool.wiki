@@ -59,7 +59,7 @@ Week 1: 2015-07-13 ~ 2015-07-18
 - [x] Create orbits which obstacles are places
 - [x] Move obstacle orbits towards to the blackhole.(which means obstacle orbits get smaller)
 - [x] Add obstacles onto obstacle orbits
-- [ ] Spawn other obstacle orbit
+- [x] Spawn other obstacle orbit
 - [ ] Check collisionsx
 
 Week 2: 2015-07-21 ~ 2015-07-25
