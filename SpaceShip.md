@@ -61,9 +61,9 @@ Week 1: 2015-07-13 ~ 2015-07-18
 - [x] [7/14] Add obstacles onto obstacle orbits
 - [x] [7/14] Spawn other obstacle orbit
 - [x] [7/14] Check collisions
-- [ ] Create MenuScene
-- [ ] Go to GameScene from MenuScene
-- [ ] Get back to MenuScene from GameScene when game is over
+- [x] Create MenuScene
+- [x] Go to GameScene from MenuScene
+- [x] Get back to MenuScene from GameScene when game is over
 
 Week 2: 2015-07-21 ~ 2015-07-25
 **Polish game: I wanna make this game fun use this week**
