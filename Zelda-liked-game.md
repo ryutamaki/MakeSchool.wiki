@@ -44,6 +44,8 @@ Player can select enemy to defeat.
 
 ## MVP
 
+**I MUST update here**
+
 - Create a player which can only move
 - Create field which limit player movement
 - Create an enemy which do nothing
