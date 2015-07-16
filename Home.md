@@ -1,2 +1,2 @@
-- https://github.com/ryutamaki/MakeSchool/wiki/Super-Hexagon-liked-game
-- https://github.com/ryutamaki/MakeSchool/wiki/Zelda-liked-game
+- https://github.com/ryutamaki/MakeSchool/wiki/SpaceShip
+- https://github.com/ryutamaki/MakeSchool/wiki/2D-GvE%10-Action-game
