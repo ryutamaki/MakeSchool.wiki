@@ -51,7 +51,7 @@ Player can select enemy to defeat.
 - [x] [7/15] Create an enemy which do nothing
 - [x] [7/15] Add an attaking function onto player
 - [x] [7/15] Add collisions check between a player attaking and an enemy
-- [ ] Add an attaking function onto enemy
+- [x] Add an attaking function onto enemy
 - [x] [7/16] Create a state machine which limit entity actions
 - [ ] Add an AI onto enemy (only move and one kind of attack)
 - [x] [7/15] Add hitpoint and damage
