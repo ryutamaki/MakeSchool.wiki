@@ -47,12 +47,12 @@ Player can select enemy to defeat.
 ### Week 1: 2015-07-13 ~ 2015-07-18
 **Creating Mockup at least you play**
 - [x] [7/15] Create a player which can only move
-- [ ] Create field which limit player movement
+- [x] [7/17] Create field which limit player movement
 - [x] [7/15] Create an enemy which do nothing
 - [x] [7/15] Add an attaking function onto player
 - [x] [7/15] Add collisions check between a player attaking and an enemy
 - [ ] Add an attaking function onto enemy
-- [ ] Create a state machine which limit entity actions
+- [x] [7/16] Create a state machine which limit entity actions
 - [ ] Add an AI onto enemy (only move and one kind of attack)
 - [x] [7/15] Add hitpoint and damage
 
