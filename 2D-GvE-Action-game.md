@@ -66,11 +66,22 @@ Player can select enemy to defeat.
 - [ ] Sync enemy hp
 
 ### Week 3: 2015-07-28 ~ 2015-08-01
-**Polish game and Finish MVP**
+**Game design and Finish MVP**
+finish 60% at least
 - [ ] Create enemy assets
 - [ ] Create character assets
 - [ ] Create enemy attack pattern
 - [ ] Create character attack pattern
+- [ ] Character parameter design
+- [ ] Level Design
 - [ ] Decide game name
 - [ ] Create MenuScene assets
 - [ ] Create battle field assets
+
+### Week 4: 2015-08-04 ~ 2015-08-08
+**Add features to make my game fun, polish game**
+- [ ] Think about an idea
+- [ ] prepare to ship
+
+### Week 5: 2015-08-11 ~ 2015-08-15
+This week should be margin.
