@@ -72,17 +72,18 @@ finish 60% at least
 - [ ] Create character assets
 - [ ] Create enemy attack pattern
 - [ ] Create character attack pattern
-- [ ] Character parameter design
-- [ ] Level Design
 - [ ] Decide game name
 - [ ] Create MenuScene assets
 - [ ] Create battle field assets
+- [ ] Gets coin when beats enemies
 - [ ] Create power up functions
 
 ### Week 4: 2015-08-04 ~ 2015-08-08
 **Add features to make my game fun, polish game**
 - [ ] Think about an idea
 - [ ] prepare to ship
+- [ ] Level Design
+- [ ] Character parameter design
 
 ### Week 5: 2015-08-11 ~ 2015-08-15
 This week should be margin.
