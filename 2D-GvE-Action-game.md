@@ -84,12 +84,12 @@ finish 60% at least
 - [ ] Title scene polish
 - [ ] Stage select scene polish
 
+ここまでに残りは設定（level design, enemy level design, coin design) だけっていう風にしておきたい。
+
 --- after Wednesday ---
 - [ ] prepare to ship
 - [ ] Character parameter design
 - [ ] Level Design
-
-ここまでに残りは設定（level design, enemy level design, coin design) だけっていう風にしておきたい。
 
 ### Week 5: 2015-08-11 ~ 2015-08-15
 This week should be margin.
