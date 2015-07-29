@@ -77,14 +77,16 @@ finish 60% at least
 - [ ] Create battle field assets
 - [ ] [MUST] Gets coin
 - [ ] [MUST] Create power up functions
-- [ ] [MUST] Result scene
 
 ### Week 4: 2015-08-04 ~ 2015-08-08
 **Add features to make my game fun, polish game**
-- [ ] Think about an idea
+- [ ] Result scene polish
+- [ ] Title scene polish
+- [ ] Stage select scene polish
+--- after Wednesday ---
 - [ ] prepare to ship
-- [ ] Level Design
 - [ ] Character parameter design
+- [ ] Level Design
 
 ### Week 5: 2015-08-11 ~ 2015-08-15
 This week should be margin.
