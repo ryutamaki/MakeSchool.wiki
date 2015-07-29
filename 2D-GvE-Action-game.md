@@ -83,6 +83,7 @@ finish 60% at least
 - [ ] Result scene polish
 - [ ] Title scene polish
 - [ ] Stage select scene polish
+
 --- after Wednesday ---
 - [ ] prepare to ship
 - [ ] Character parameter design
