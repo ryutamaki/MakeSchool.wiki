@@ -90,6 +90,7 @@ finish 60% at least
 - [ ] prepare to ship
 - [ ] Character parameter design
 - [ ] Level Design
+- [ ] Make tutorial
 
 ### Week 5: 2015-08-11 ~ 2015-08-15
 This week should be margin.
