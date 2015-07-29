@@ -73,10 +73,10 @@ finish 60% at least
 - [ ] Create enemy attack pattern
 - [ ] Create character attack pattern
 - [ ] Decide game name
-- [ ] Create MenuScene assets
+- [ ] [MUST] Create MenuScene assets
 - [ ] Create battle field assets
-- [ ] Gets coin when beats enemies
-- [ ] Create power up functions
+- [ ] [MUST] Gets coin
+- [ ] [MUST] Create power up functions
 
 ### Week 4: 2015-08-04 ~ 2015-08-08
 **Add features to make my game fun, polish game**
