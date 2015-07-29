@@ -77,6 +77,7 @@ finish 60% at least
 - [ ] Create battle field assets
 - [ ] [MUST] Gets coin
 - [ ] [MUST] Create power up functions
+- [ ] [MUST] Result scene
 
 ### Week 4: 2015-08-04 ~ 2015-08-08
 **Add features to make my game fun, polish game**
