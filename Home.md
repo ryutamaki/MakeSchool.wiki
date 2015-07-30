@@ -1,2 +1,2 @@
 - https://github.com/ryutamaki/MakeSchool/wiki/SpaceShip
-- https://github.com/ryutamaki/MakeSchool/wiki/2D-GvE%10-Action-game
+- https://github.com/ryutamaki/MakeSchool/wiki/CIRCLE
