@@ -74,9 +74,9 @@ finish 60% at least
 - [ ] Create character attack pattern
 - [ ] Decide game name
 - [ ] [MUST] Create MenuScene assets
-- [ ] Create battle field assets
-- [ ] [MUST] Gets coin
-- [ ] [MUST] Create power up functions
+- [ ] Add a class on to entities
+- [x] [7/30] Gets coin
+- [x] [7/30] Create power up functions
 
 ### Week 4: 2015-08-04 ~ 2015-08-08
 **Add features to make my game fun, polish game**
