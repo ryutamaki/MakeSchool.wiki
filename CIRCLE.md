@@ -89,8 +89,10 @@ finish 60% at least
 --- after Wednesday ---
 - [ ] prepare to ship
 - [ ] Character parameter design
-- [ ] Level Design
-- [ ] Make tutorial
+- [x] Level Design
+- [x] Make tutorial
 
 ### Week 5: 2015-08-11 ~ 2015-08-15
-This week should be margin.
+
+- [ ] campaign mode
+- [ ] add enemy and enemy pattern as much as I can
