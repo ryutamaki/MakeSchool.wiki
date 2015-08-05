@@ -82,7 +82,7 @@ finish 60% at least
 **Add features to make my game fun, polish game**
 - [x] Result scene polish
 - [x] Title scene polish
-- [ ] Stage select scene polish
+- [x] Stage select scene polish
 
 ここまでに残りは設定（level design, enemy level design, coin design) だけっていう風にしておきたい。
 
