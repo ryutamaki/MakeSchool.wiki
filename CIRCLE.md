@@ -72,16 +72,16 @@ finish 60% at least
 - [ ] Create character assets
 - [ ] Create enemy attack pattern
 - [ ] Create character attack pattern
-- [ ] Decide game name
-- [ ] [MUST] Create MenuScene assets
-- [ ] Add a class on to entities
+- [x] Decide game name
+- [x] [MUST] Create MenuScene assets
+- [x] Add a class on to entities
 - [x] [7/30] Gets coin
 - [x] [7/30] Create power up functions
 
 ### Week 4: 2015-08-04 ~ 2015-08-08
 **Add features to make my game fun, polish game**
-- [ ] Result scene polish
-- [ ] Title scene polish
+- [x] Result scene polish
+- [x] Title scene polish
 - [ ] Stage select scene polish
 
 ここまでに残りは設定（level design, enemy level design, coin design) だけっていう風にしておきたい。
