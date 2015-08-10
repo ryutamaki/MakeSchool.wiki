@@ -94,5 +94,6 @@ finish 60% at least
 
 ### Week 5: 2015-08-11 ~ 2015-08-15
 
-- [ ] campaign mode
-- [ ] add enemy and enemy pattern as much as I can
+- [ ] Add a character "rank" and show symbol mark which represents the rank.(1day)
+- [ ] Polish character parameters, behavior, attacking motions, AIs.(1day)
+- [ ] Re-create UI。(1day）
